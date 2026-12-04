@@ -1,0 +1,26 @@
+{
+  "name": "stick-war-ultimate",
+  "version": "1.0.0",
+  "description": "Stick War Ultimate",
+  "author": "Stick War Ultimate",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis --publish never"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.stickwar.ultimate",
+    "productName": "Stick War Ultimate",
+    "files": ["main.js", "www/**"],
+    "win": { "target": "nsis" },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  }
+}
